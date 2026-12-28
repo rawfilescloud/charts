@@ -25,6 +25,17 @@ entries:
   smtp:
   - apiVersion: v2
     appVersion: latest
+    created: "2026-12-28T09:31:35.976983625Z"
+    description: exim based smtp smarthost / mail relay
+    digest: 30d12a82831cfa58235dbf665194925949d6acbe3cc661762724dd856acb3d0c
+    home: https://github.com/namshi/docker-smtp
+    name: smtp
+    type: application
+    urls:
+    - https://raw.githubusercontent.com/rawfilescloud/charts/refs/heads/main/smtp-1.0.2.tgz
+    version: 1.0.2
+  - apiVersion: v2
+    appVersion: latest
     created: "2025-09-19T17:43:42.910671+04:00"
     description: exim based smtp smarthost / mail relay
     digest: 364eaf6cd6b72ce9cecbf1de6b7bf88063f35296170fddfd8b7a03069a83fa47
@@ -34,4 +45,4 @@ entries:
     urls:
     - https://raw.githubusercontent.com/rawfilescloud/charts/refs/heads/main/smtp-1.0.1.tgz
     version: 1.0.1
-generated: "2025-10-23T21:14:32.749832+04:00"
+generated: "2026-12-28T09:31:35.976583083Z"
